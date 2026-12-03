@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude for Noobs: a free two-page start | Rival Bays</title>
+<meta name="description" content="Free guide: what Claude is, the one habit that fixes bad answers, and five copy-paste prompts to try today.">
+<meta property="og:title" content="Claude for Noobs (free)">
+<meta property="og:description" content="What Claude is, how to talk to it, and five prompts to try today. From the maker of Rival Bays.">
+<meta property="og:image" content="https://cramedlogic.github.io/img/og.jpg">
+<meta name="theme-color" content="#0a1426">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Source+Serif+4:opsz,wght@8..60,400..700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1426;--ink:#1b2333;--pink:#e0407a;--gold:#ffb21f;--rule:#e3e6ec}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f5f8;color:var(--ink);font:17px/1.65 "Source Serif 4",Georgia,serif}
+header{background:radial-gradient(60% 120% at 50% 0%,#2a1640,transparent 70%),linear-gradient(170deg,#13233d,#08101f);color:#f6efe2;padding:22px 20px 56px}
+.top{max-width:760px;margin:0 auto 40px;display:flex;justify-content:space-between;align-items:center;font:700 15px Archivo,sans-serif}
+.top a{color:#f6efe2;text-decoration:none;display:flex;gap:10px;align-items:center}
+.top img{border-radius:50%}
+.top .dl{border:2px solid #f6efe2;border-radius:10px;padding:8px 14px}
+.top .dl:hover{background:#f6efe2;color:#0a1426}
+.hero{max-width:760px;margin:0 auto}
+.free{display:inline-block;background:var(--pink);color:#fff;font:900 13px Archivo,sans-serif;letter-spacing:.08em;padding:5px 12px;border-radius:99px}
+h1{font:900 clamp(40px,8vw,68px)/1 Archivo,sans-serif;font-stretch:118%;margin:16px 0 14px}
+.hero p{font-size:19px;opacity:.88;max-width:52ch;margin:0}
+main{max-width:760px;margin:-28px auto 0;background:#fff;border-radius:16px;padding:44px clamp(20px,5vw,56px);box-shadow:0 20px 50px rgba(10,20,38,.12)}
+h2{font:900 28px/1.1 Archivo,sans-serif;font-stretch:112%;color:var(--navy);margin:44px 0 14px;padding-bottom:10px;border-bottom:3px solid var(--navy);position:relative}
+h2:first-child{margin-top:0}
+h2::after{content:"";position:absolute;left:0;bottom:-3px;width:90px;height:3px;background:linear-gradient(90deg,var(--pink),var(--gold))}
+li::marker{color:var(--pink);font-weight:700}
+table{width:100%;border-collapse:collapse;font:15px/1.4 Archivo,sans-serif;margin:16px 0 22px;display:block;overflow-x:auto}
+th{background:var(--navy);color:#f6efe2;text-align:left;padding:10px 12px}
+td{padding:10px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
+pre{background:#08101f;color:#e6e9f0;border-left:3px solid var(--pink);border-radius:10px;padding:44px 18px 16px;white-space:pre-wrap;font:14px/1.55 "JetBrains Mono",Consolas,monospace;position:relative}
+.copy{position:absolute;top:8px;right:8px;background:#1d2a44;color:#f6efe2;border:0;border-radius:6px;font:700 12px Archivo,sans-serif;padding:5px 10px;cursor:pointer}
+code{font-family:"JetBrains Mono",Consolas,monospace}
+em{color:#5b6577}
+.cta{max-width:760px;margin:28px auto 60px;background:var(--navy);color:#f6efe2;border-radius:16px;padding:32px clamp(20px,5vw,48px);text-align:center;font-family:Archivo,sans-serif}
+.cta h3{font:900 26px/1.15 Archivo,sans-serif;margin:0 0 10px}
+.cta p{opacity:.85;margin:0 0 20px}
+.cta a{display:inline-block;background:linear-gradient(180deg,#ffd76a,#c9962b);color:#2a1a00;font-weight:900;text-decoration:none;padding:14px 26px;border-radius:12px;margin:4px}
+@media print{header{background:none;color:#0a1426;padding:0 0 10px}.top,.copy,.cta{display:none}main{box-shadow:none;margin:0;padding:0}body{background:#fff}}
+.cta a.alt{background:none;border:2px solid #f6efe2;color:#f6efe2}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><a href="./"><img src="img/pfp.webp" alt="" width="36" height="36">Rival Bays</a><a class="dl" href="#" onclick="window.print();return false">Save as PDF</a></div>
+  <div class="hero"><span class="free">FREE GUIDE</span><h1>Claude for Noobs</h1>
+  <p>What Claude is, the one habit that fixes bad answers, and five prompts to try today. Five minutes to read.</p></div>
+</header>
+<main>
+<h2>1. What Claude is, and where to use it</h2>
+<p>Claude is an AI assistant made by Anthropic. You type to it like you'd text a very fast, very well-read coworker, and it answers, writes, explains, plans, reads files and searches the web.</p>
+<p><strong>Where to use it:</strong> claude.ai in your browser, the desktop app, or the iOS and Android apps. It's the same account everywhere.</p>
+<p><strong>What the free plan gets you</strong> (from Claude's pricing page, December 2026):</p>
+<ul>
+<li>Chat on web, desktop and mobile, with web search</li>
+<li>Upload files and images and ask about them</li>
+<li>Create files and Artifacts (documents, small apps and pages Claude builds in a side panel)</li>
+<li>Memory across conversations, and up to 5 Projects</li>
+<li>Usage limits that reset every 5 hours and every week</li>
+</ul>
+<p><strong>Pro</strong> ($20 a month, or $17 a month billed yearly) adds more usage, more models and <strong>Claude Code</strong>, the version that can work directly on your computer. You don't need it to learn the basics. Prices and plans can change, so check claude.com/pricing.</p>
+<h2>2. The one habit that fixes most bad answers</h2>
+<p>Bad answers usually come from short prompts. Claude can't read your mind. It only knows what you tell it. Give it these four things:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>What to say</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Who you are</strong></td>
+<td>Your situation</td>
+<td>"I'm a college student with 10 hours a week"</td>
+</tr>
+<tr>
+<td><strong>The goal</strong></td>
+<td>What you want at the end</td>
+<td>"I want a weekly study plan for my thermodynamics final"</td>
+</tr>
+<tr>
+<td><strong>The details</strong></td>
+<td>Facts, limits, what you've tried</td>
+<td>"The exam is Dec 15. I'm weakest on entropy."</td>
+</tr>
+<tr>
+<td><strong>The format</strong></td>
+<td>What the answer should look like</td>
+<td>"A table by day, max 2 hours a day"</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Weak:</strong> "help me study"</p>
+<p><strong>Strong:</strong> "I'm an engineering student with a thermo final on Dec 15 and about 2 hours a day. I'm weakest on entropy. Make me a day-by-day table that covers everything, with extra time on entropy, and end each day with 3 practice questions."</p>
+<p>Then <strong>keep talking.</strong> The first answer is a draft. Say what's wrong: "too long," "make day 3 easier," "explain step 2 like I'm 12." Claude remembers everything earlier in the same chat.</p>
+<h2>3. Five prompts to try today</h2>
+<p>Copy these, fill in the brackets, and paste.</p>
+<p><strong>1. Learn anything</strong></p>
+<pre><code>Explain [TOPIC] to me like I'm smart but new to it. Start with a one-line summary, then an everyday example, then the 3 things beginners get wrong. Then quiz me with 3 questions, one at a time, and wait for my answer.</code></pre>
+<p><strong>2. Turn a mess into a plan</strong></p>
+<pre><code>Here's everything on my plate this week: [PASTE LIST]. I have [X] free hours. Sort it by what matters most, cut what I should drop, and give me a day-by-day plan.</code></pre>
+<p><strong>3. Read a document for you</strong></p>
+<pre><code>[Upload a PDF] Summarise this in 5 bullets. Then list anything that costs me money, has a deadline, or that I should push back on.</code></pre>
+<p><strong>4. Write in your voice</strong></p>
+<pre><code>Here are 3 messages I wrote: [PASTE]. Learn how I write. Now draft a reply to this one in my style, short and casual: [PASTE].</code></pre>
+<p><strong>5. Video ideas</strong></p>
+<pre><code>I want to make 60-second vertical videos about [TOPIC]. Give me 10 ideas where the first sentence states a rule and the second breaks it. Rank them by how likely someone is to keep watching.</code></pre>
+<h2>4. Three rules so it doesn't burn you</h2>
+<ol>
+<li><strong>Check facts that matter.</strong> Claude can be confidently wrong, especially about numbers, dates, prices and quotes. Ask it to "search the web and give me the sources," then open them.</li>
+<li><strong>Don't paste secrets.</strong> No passwords, bank numbers or anyone else's private information.</li>
+<li><strong>Use Projects for anything ongoing.</strong> Put your notes and rules in a Project once, and every chat in it starts already knowing them.</li>
+</ol>
+<h2>5. Where to go next</h2>
+<p>This is how you <strong>talk</strong> to Claude. The next step is giving an AI agent real tools on your own computer, so it can <strong>do the work</strong> instead of only answering.</p>
+<p>That's how I make Rival Bays: an agent on my PC writes each episode, generates every voice, builds the animation, checks its own frames, and schedules the posts. Episode 1 passed 3.6 million views.</p>
+<p><strong>Rival Bays Method: Basic Setup</strong> walks you through installing the free tools and gives you the exact prompts for your first episode. <strong>The Ultimate Guide</strong> has every instruction, script and fix behind the channel.</p>
+<p>Both are at <strong><a href="./#pricing">cramedlogic.github.io</a></strong>, on launch pricing until January 1.</p>
+<p><em>Not affiliated with or endorsed by Anthropic. Claude is a trademark of Anthropic. Plan details were checked on claude.com/pricing in December 2026 and may change.</em></p>
+</main>
+<section class="cta">
+  <h3>Ready to make an AI do the work?</h3>
+  <p>Basic Setup walks you through the install and gives you the exact prompts for your first episode.</p>
+  <a href="./#pricing">See the guides, on launch pricing</a>
+  <a class="alt" href="./">How Rival Bays is made</a>
+</section>
+<script>
+document.querySelectorAll('pre').forEach(function (p) {
+  var b = document.createElement('button'); b.className = 'copy'; b.textContent = 'Copy';
+  b.onclick = function () { navigator.clipboard.writeText(p.innerText.replace(/Copy(ed)?$/, '').trim()); b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500); };
+  p.appendChild(b);
+});
+</script>
+</body>
+</html>
